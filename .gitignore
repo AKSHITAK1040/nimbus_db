@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+out/
+data/
+*.log
+*.wal
+*.snapshot
+*.user
+*.suo
+*.vcxproj.user
+
